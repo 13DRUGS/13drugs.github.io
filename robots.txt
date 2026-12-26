@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://winblock-gomel.opalglobe14.chatgpt.site/sitemap.xml
